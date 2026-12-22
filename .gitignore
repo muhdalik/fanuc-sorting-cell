@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+photo.png
+sort_cell_original.py
+cell/practice*.rdk
+cell/cell.rdk
+cell/*.robot

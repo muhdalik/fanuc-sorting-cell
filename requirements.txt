@@ -1,0 +1,4 @@
+robodk
+numpy
+pillow
+anthropic
